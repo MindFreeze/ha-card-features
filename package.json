@@ -2,8 +2,10 @@
   "name": "ha-card-features",
   "version": "0.0.1",
   "description": "Custom features for Home Assistant cards",
-  "main": "index.js",
+  "main": "dist/ha-card-features.js",
   "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -18,7 +20,10 @@
   "homepage": "https://github.com/MindFreeze/ha-card-features#readme",
   "dependencies": {
     "custom-card-helpers": "^1.9.0",
-    "lit": "^3.3.1",
-    "typescript": "^5.9.2"
+    "lit": "^3.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "vite": "^5.4.0"
   }
 }
