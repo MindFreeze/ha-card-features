@@ -1,0 +1,24 @@
+{
+  "name": "ha-card-features",
+  "version": "0.0.1",
+  "description": "Custom features for Home Assistant cards",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MindFreeze/ha-card-features.git"
+  },
+  "author": "MindFreeze",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/MindFreeze/ha-card-features/issues"
+  },
+  "homepage": "https://github.com/MindFreeze/ha-card-features#readme",
+  "dependencies": {
+    "custom-card-helpers": "^1.9.0",
+    "lit": "^3.3.1",
+    "typescript": "^5.9.2"
+  }
+}
