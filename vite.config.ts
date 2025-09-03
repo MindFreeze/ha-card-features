@@ -6,12 +6,12 @@ export default defineConfig({
       entry: 'src/index.ts',
       name: 'Papaya',
       formats: ['iife'],
-      fileName: 'papaya'
+      fileName: 'papaya',
     },
     outDir: 'dist',
     rollupOptions: {
       output: {
-        entryFileNames: 'papaya.js'
+        entryFileNames: 'papaya.js',
       }
     }
   }
